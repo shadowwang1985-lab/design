@@ -1,0 +1,2353 @@
+<!DOCTYPE html>
+<!-- saved from url=(0319)https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718 -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style data-omelette-injected="">html,body{background:transparent}</style><script data-omelette-injected="">(()=>{var A=["https://claude.ai","https://preview.claude.ai","https://eap-omelette.claude.ai"];var L=30000;var u=3000;document.addEventListener("DOMContentLoaded",()=>{const V=window.Babel;const $="om-src-id";if(V&&V.registerPlugin&&!(V.availablePlugins&&V.availablePlugins[$])){V.registerPlugin($,({types:Q})=>({visitor:{JSXOpeningElement(W,X){const K=W.node;if(K.name&&K.name.type==="JSXMemberExpression")return;for(let J=0;J<K.attributes.length;J++){const w=K.attributes[J];if(w.type==="JSXAttribute"&&w.name&&w.name.name==="data-om-id")return}const z=X.file&&X.file.opts&&X.file.opts.filename||"?";const k=K.loc&&K.loc.start;const C=`jsx:${z}:${K.start??0}:${k?k.line:0}:${k?k.column+1:0}`;K.attributes.push(Q.jsxAttribute(Q.jsxIdentifier("data-om-id"),Q.stringLiteral(C)))}}}))}const Z=["transform-react-jsx-source",$];document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach((Q,W)=>{const X=Q.getAttribute("data-plugins")||"";const K=Z.filter((z)=>X.indexOf(z)<0);if(K.length){Q.setAttribute("data-plugins",X?`${X},${K.join(",")}`:K.join(","))}if(!Q.hasAttribute("data-filename")){Q.setAttribute("data-filename",Q.getAttribute("src")||`inline-${W}`)}})});var b=window.parent;if(b&&b!==window){const V=(z,k)=>{try{b.postMessage({__omelette_log:true,type:z,data:k},"*")}catch{}};["log","warn","error"].forEach((z)=>{const k=console[z];console[z]=(...C)=>{const J=C.map((w)=>{try{return typeof w==="object"?JSON.stringify(w):String(w)}catch{try{return String(w)}catch{return"[unstringifiable]"}}}).join(" ");V(z,J);k.apply(console,C)}});window.addEventListener("error",(z)=>{const k=z.target;if(k&&k!==window&&k.tagName){const C=k.src||k.href||"";V("resource_error",`${k.tagName} failed to load: ${C}`)}else{V("error",`${z.message||"Unknown error"} at ${z.filename||"?"}:${z.lineno||0}:${z.colno||0}`)}},true);window.addEventListener("unhandledrejection",(z)=>{const k=z.reason;const C=k instanceof Error?`${k.message} ${k.stack}`:String(k);V("error",`Unhandled rejection: ${C}`)});const $=()=>{try{b.postMessage({type:"omelette:height",height:document.documentElement.scrollHeight},"*")}catch{}};if(document.readyState==="complete")$();else window.addEventListener("load",$);if(window.ResizeObserver)new ResizeObserver($).observe(document.documentElement);const Z={};let Q=0;window.claude={complete(z){return new Promise((k,C)=>{if(!A.length){C(new Error("claude.complete: no parent origin"));return}const J=`c${++Q}`;const w=()=>setTimeout(()=>{delete Z[J];C(new Error(`claude.complete: no data for ${L/1000}s`))},L);const Y=w();Z[J]={resolve:k,reject:C,text:"",t:Y,arm:w};try{for(const F of A){b.postMessage({__om_api:true,id:J,body:z},F)}}catch(F){clearTimeout(Y);delete Z[J];C(F)}})}};const W={};let X=0;window.omelette={writeFile:(z,k)=>new Promise((C,J)=>{if(!A.length){C();return}const w=`f${++X}`;const Y=setTimeout(()=>{delete W[w];C()},u);W[w]={resolve:C,reject:J,t:Y};try{for(const F of A){b.postMessage({__om_file:true,id:w,op:"write",path:z,content:k},F)}}catch{clearTimeout(Y);delete W[w];C()}})};const K=(z)=>{try{return JSON.stringify(z)}catch{return JSON.stringify(String(z))}};window.addEventListener("message",(z)=>{if(A.indexOf(z.origin)<0)return;if(z.source!==b)return;const k=z.data;if(!k)return;if(k.__om_file_r){const w=W[k.id];if(!w)return;clearTimeout(w.t);delete W[k.id];if(k.ok)w.resolve();else w.reject(new Error(k.error||"write failed"));return}if(k.__om_api_r){const w=Z[k.id];if(!w)return;if(k.error!=null){clearTimeout(w.t);delete Z[k.id];w.reject(new Error(k.error));return}if(k.chunk!=null){clearTimeout(w.t);w.t=w.arm();w.text+=k.chunk;return}if(k.done){clearTimeout(w.t);delete Z[k.id];w.resolve(k.text!=null?k.text:w.text);return}return}if(!k.__om_eval)return;const C=k;const J=(w)=>{z.source.postMessage({...w,__om_eval_r:1,id:C.id},z.origin)};try{const w=(0,eval)(C.code);if(w&&typeof w.then==="function"){w.then((Y)=>J({ok:1,v:K(Y)}),(Y)=>J({ok:0,e:String(Y)}))}else{J({ok:1,v:K(w)})}}catch(w){J({ok:0,e:String(w)})}})}})();
+</script>
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONBOT SPACE — Design System</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./MOONBOT SPACE — Design System_files/css2" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     MOONBOT SPACE · DESIGN TOKENS
+     The whole brand sits in these ~30 lines.
+     ============================================================ */
+  :root {
+    /* ── Color · 仅三色 ── */
+    --orange:      #F97316;   /* 探月橙 · 唯一彩色 */
+    --orange-deep: #C2410C;   /* 仅用于 Logo 内置渐变 */
+    --warm:        #F5F0E8;   /* 暖白 · 主文字色 */
+    --warm-dim:    #A8A29E;   /* 暖白 60% · 次级 */
+    --warm-faint:  #57534E;   /* 暖白 30% · 注释 */
+    --black:       #080808;   /* 近黑 · 页面底色 */
+    --black-lift:  #111111;   /* 卡片极轻提亮 */
+    --line:        #1F1D1B;   /* 1px 分隔线 */
+
+    /* ── Type stack ── */
+    --f-display: "Bebas Neue", "Helvetica Neue", sans-serif;
+    --f-serif:   "Noto Serif SC", "Songti SC", serif;
+    --f-sans:    "Noto Sans SC", -apple-system, sans-serif;
+    --f-mono:    "Space Mono", ui-monospace, monospace;
+
+    /* ── Motion ── */
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+    /* ── Scale ── */
+    --max: 1280px;
+    --gutter: 32px;
+  }
+
+  /* ============================================================
+     RESET
+     ============================================================ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--black); color: var(--warm); }
+  body {
+    font-family: var(--f-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+    cursor: none;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: none; }
+  input, textarea { font: inherit; color: inherit; }
+  img, svg { display: block; }
+  ::selection { background: var(--orange); color: var(--black); }
+
+  /* sharp corners — global enforcement */
+  *, button, input, textarea, .card, .tag, .pill, .btn { border-radius: 0 !important; }
+
+  /* ============================================================
+     CUSTOM CURSOR · 探月橙圆点 + 半透明圆环
+     ============================================================ */
+  .cursor-dot, .cursor-ring {
+    position: fixed; top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    will-change: transform;
+  }
+  .cursor-dot {
+    width: 10px; height: 10px;
+    background: var(--orange);
+    transform: translate(-50%, -50%);
+    border-radius: 50% !important;
+    mix-blend-mode: normal;
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(249, 115, 22, 0.5);
+    transform: translate(-50%, -50%);
+    border-radius: 50% !important;
+    transition: width .25s var(--ease), height .25s var(--ease), border-color .25s var(--ease);
+  }
+  .cursor-ring.hover {
+    width: 56px; height: 56px;
+    border-color: rgba(249, 115, 22, 0.9);
+  }
+  @media (hover: none) {
+    body { cursor: auto; }
+    .cursor-dot, .cursor-ring { display: none; }
+    button, a { cursor: pointer; }
+  }
+
+  /* ============================================================
+     LAYOUT PRIMITIVES
+     ============================================================ */
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+  section.s {
+    padding: 120px 0;
+    border-top: 1px solid var(--line);
+    position: relative;
+  }
+  section.s:first-of-type { border-top: 0; }
+
+  .s-head {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 48px;
+    margin-bottom: 64px;
+    align-items: baseline;
+  }
+  .s-num {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    color: var(--warm-faint);
+    letter-spacing: 0.08em;
+  }
+  .s-title { display: flex; flex-direction: column; gap: 8px; }
+  .s-title-en {
+    font-family: var(--f-display);
+    font-size: 56px;
+    line-height: 0.9;
+    letter-spacing: 0.01em;
+    color: var(--warm);
+  }
+  .s-title-cn {
+    font-family: var(--f-serif);
+    font-size: 18px;
+    color: var(--warm-dim);
+    letter-spacing: 0.04em;
+  }
+  .s-desc {
+    font-size: 14px;
+    color: var(--warm-dim);
+    max-width: 56ch;
+    line-height: 1.7;
+    margin-top: 16px;
+  }
+
+  /* ============================================================
+     NAV
+     ============================================================ */
+  nav.top {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+    background: rgba(8, 8, 8, 0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.top .wrap {
+    height: 56px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo {
+    display: flex; align-items: center;
+    height: 28px;
+  }
+  .nav-logo img {
+    height: 28px;
+    width: auto;
+    display: block;
+  }
+  .nav-links {
+    display: flex; gap: 28px;
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--warm-dim);
+    text-transform: uppercase;
+  }
+  .nav-links a:hover { color: var(--orange); }
+  .nav-meta {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    color: var(--warm-faint);
+    letter-spacing: 0.08em;
+  }
+  .nav-meta .dot {
+    display: inline-block;
+    width: 6px; height: 6px;
+    background: var(--orange);
+    border-radius: 50% !important;
+    margin-right: 6px;
+    vertical-align: 1px;
+    animation: pulse 2.4s var(--ease) infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    padding: 140px 0 100px;
+    display: flex; align-items: center;
+    overflow: hidden;
+    border-top: 0;
+  }
+  .hero-anchor {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .hero-anchor span {
+    position: absolute;
+    font-family: var(--f-display);
+    font-size: clamp(220px, 32vw, 480px);
+    line-height: 0.85;
+    color: var(--warm);
+    opacity: 0.04;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    user-select: none;
+  }
+  .hero-anchor span.a1 { top: 8%; left: -4%; }
+  .hero-anchor span.a2 { bottom: 6%; right: -8%; }
+
+  .hero .wrap {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .hero-meta {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .hero-meta::before {
+    content: ""; display: block;
+    width: 32px; height: 1px;
+    background: var(--orange);
+  }
+
+  .hero-h1 {
+    font-family: var(--f-display);
+    font-size: clamp(64px, 8vw, 132px);
+    line-height: 0.86;
+    letter-spacing: 0.005em;
+    margin-bottom: 36px;
+  }
+  .hero-h1 .orange { color: var(--orange); }
+  .hero-h1 .dim { color: var(--warm-dim); display: block; font-size: 0.42em; letter-spacing: 0.04em; margin-top: 18px; font-family: var(--f-display); }
+
+  .hero-sub {
+    font-family: var(--f-serif);
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--warm-dim);
+    max-width: 42ch;
+    margin-bottom: 48px;
+  }
+  .hero-sub b { color: var(--warm); font-weight: 600; }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-stats > div {
+    padding: 24px 0;
+    border-right: 1px solid var(--line);
+  }
+  .hero-stats > div:last-child { border-right: 0; padding-left: 24px; }
+  .hero-stats > div:not(:first-child) { padding-left: 24px; }
+  .hero-stats .n {
+    font-family: var(--f-display);
+    font-size: 44px;
+    line-height: 1;
+    color: var(--orange);
+    letter-spacing: 0.01em;
+  }
+  .hero-stats .l {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  /* ── MOON ── */
+  .moon-stage {
+    position: relative;
+    aspect-ratio: 1;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .moon {
+    position: relative;
+    width: 78%;
+    aspect-ratio: 1;
+    border-radius: 50% !important;
+    background:
+      radial-gradient(circle at 28% 28%,
+        #FFB37A 0%,
+        var(--orange) 18%,
+        #B8390C 55%,
+        #2A0E04 92%);
+    box-shadow:
+      inset -40px -40px 100px rgba(0,0,0,0.65),
+      inset 30px 30px 80px rgba(255, 200, 140, 0.15),
+      0 0 120px rgba(249, 115, 22, 0.18);
+    animation: moonReveal 2.4s var(--ease) both;
+  }
+  .moon::before {
+    /* texture overlay */
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50% !important;
+    background:
+      radial-gradient(circle at 65% 70%, rgba(0,0,0,0.4) 0%, transparent 8%),
+      radial-gradient(circle at 40% 80%, rgba(0,0,0,0.35) 0%, transparent 5%),
+      radial-gradient(circle at 75% 35%, rgba(0,0,0,0.3) 0%, transparent 4%),
+      radial-gradient(circle at 30% 55%, rgba(0,0,0,0.25) 0%, transparent 3%),
+      radial-gradient(circle at 55% 25%, rgba(0,0,0,0.2) 0%, transparent 3.5%),
+      radial-gradient(circle at 20% 30%, rgba(255,180,120,0.1) 0%, transparent 6%);
+    mix-blend-mode: multiply;
+    opacity: 0.9;
+  }
+  .moon::after {
+    /* grain */
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50% !important;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/></svg>");
+    mix-blend-mode: overlay;
+    opacity: 0.35;
+  }
+  @keyframes moonReveal {
+    from { transform: translateY(60%); opacity: 0; }
+    to   { transform: translateY(0);   opacity: 1; }
+  }
+  .moon-orbit {
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(168, 162, 158, 0.12);
+    border-radius: 50% !important;
+    animation: spin 60s linear infinite;
+  }
+  .moon-orbit::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 50%;
+    width: 6px; height: 6px;
+    transform: translate(-50%, -50%);
+    background: var(--orange);
+    border-radius: 50% !important;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .moon-label {
+    position: absolute;
+    bottom: -8px; left: 50%; transform: translateX(-50%);
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .moon-coord {
+    position: absolute;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.08em;
+  }
+  .moon-coord.tl { top: 4%; left: 0; }
+  .moon-coord.tr { top: 4%; right: 0; text-align: right; }
+  .moon-coord.bl { bottom: 8%; left: 0; }
+
+  /* ============================================================
+     COLOR · 仅三色
+     ============================================================ */
+  .colors {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .swatch {
+    aspect-ratio: 1.2;
+    padding: 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: relative;
+  }
+  .swatch.orange { background: var(--orange); color: var(--black); aspect-ratio: 0.9; grid-row: span 2; }
+  .swatch.warm   { background: var(--warm);   color: var(--black); }
+  .swatch.warm-dim { background: var(--warm-dim); color: var(--black); }
+  .swatch.warm-faint { background: var(--warm-faint); color: var(--warm); }
+  .swatch.black  { background: var(--black);  color: var(--warm); border: 1px solid var(--line); }
+  .swatch.line   { background: var(--line);   color: var(--warm-dim); }
+  .swatch .name {
+    font-family: var(--f-display);
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+  .swatch.orange .name { font-size: 56px; }
+  .swatch .meta {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    line-height: 1.6;
+  }
+  .swatch .role {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    opacity: 0.7;
+    margin-bottom: 6px;
+  }
+  .swatch .cn {
+    font-family: var(--f-serif);
+    font-size: 14px;
+    margin-top: 4px;
+    opacity: 0.85;
+  }
+
+  .color-rules {
+    margin-top: 32px;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .color-rules > div {
+    background: var(--black);
+    padding: 24px;
+  }
+  .color-rules .num {
+    font-family: var(--f-display);
+    font-size: 42px;
+    color: var(--orange);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .color-rules .h {
+    font-family: var(--f-serif);
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .color-rules .d {
+    font-size: 13px;
+    color: var(--warm-dim);
+    line-height: 1.7;
+  }
+
+  /* ============================================================
+     TYPOGRAPHY
+     ============================================================ */
+  .type-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border: 1px solid var(--line);
+  }
+  .type-row {
+    display: grid;
+    grid-template-columns: 240px 1fr 220px;
+    border-top: 1px solid var(--line);
+    align-items: center;
+    min-height: 180px;
+  }
+  .type-row:first-child { border-top: 0; }
+  .type-row .label {
+    padding: 24px;
+    border-right: 1px solid var(--line);
+    align-self: stretch;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .type-row .label .role {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+  }
+  .type-row .label .fam {
+    font-family: var(--f-mono);
+    font-size: 14px;
+    color: var(--warm);
+  }
+  .type-row .specimen { padding: 24px 32px; }
+  .type-row .specimen.bebas {
+    font-family: var(--f-display);
+    font-size: 88px;
+    line-height: 0.92;
+    letter-spacing: 0.005em;
+  }
+  .type-row .specimen.serif {
+    font-family: var(--f-serif);
+    font-size: 32px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+  .type-row .specimen.mono {
+    font-family: var(--f-mono);
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--warm-dim);
+  }
+  .type-row .specimen.sans {
+    font-family: var(--f-sans);
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--warm-dim);
+    font-weight: 300;
+  }
+  .type-row .specs {
+    padding: 24px;
+    border-left: 1px solid var(--line);
+    align-self: stretch;
+    font-family: var(--f-mono);
+    font-size: 11px;
+    color: var(--warm-faint);
+    line-height: 2;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .type-row .specs span { color: var(--warm-dim); }
+
+  .type-scale {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    border: 1px solid var(--line);
+  }
+  .type-scale > div {
+    padding: 24px;
+    border-right: 1px solid var(--line);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .type-scale > div:last-child { border-right: 0; }
+  .type-scale .num {
+    font-family: var(--f-display);
+    font-size: 48px;
+    line-height: 0.9;
+    color: var(--warm);
+  }
+  .type-scale .px {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.1em;
+  }
+
+  /* ============================================================
+     SPACING / GRID / SHAPE
+     ============================================================ */
+  .shape-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .shape-cell {
+    background: var(--black);
+    padding: 48px;
+    aspect-ratio: 1.6;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .shape-cell .demo { flex: 1; display: flex; align-items: center; justify-content: center; gap: 12px; }
+  .shape-cell .demo .b {
+    width: 88px; height: 88px;
+    border: 1px solid var(--orange);
+    background: rgba(249,115,22,0.08);
+  }
+  .shape-cell .demo .b.solid { background: var(--orange); }
+  .shape-cell .demo .b.empty { background: transparent; border-color: var(--warm-faint); }
+  .shape-cell.bad .demo .b { border-radius: 16px !important; border-color: #6b2a1a; background: rgba(249,115,22,0.04); }
+  .shape-cell .lab {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--warm-dim);
+  }
+  .shape-cell.bad .lab { color: #6b2a1a; }
+  .shape-cell .lab b { color: var(--orange); font-weight: 700; }
+  .shape-cell.bad .lab b { color: #B91C1C; }
+
+  .space-scale {
+    margin-top: 32px;
+    border: 1px solid var(--line);
+    padding: 32px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .space-row {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    align-items: center;
+    gap: 16px;
+  }
+  .space-row .key {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    color: var(--warm-dim);
+  }
+  .space-row .bar {
+    height: 14px;
+    background: var(--orange);
+  }
+  .space-row .px {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    color: var(--warm-faint);
+    text-align: right;
+  }
+
+  /* ============================================================
+     COMPONENTS
+     ============================================================ */
+  .comp-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .comp-cell {
+    background: var(--black);
+    padding: 40px;
+    display: flex; flex-direction: column; gap: 20px;
+  }
+  .comp-cell .head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .comp-cell .head .t {
+    font-family: var(--f-display);
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .comp-cell .head .id {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--warm-faint);
+  }
+  .comp-cell .row {
+    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+  }
+
+  /* ─ Buttons ─ */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px;
+    font-family: var(--f-mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transition: all .25s var(--ease);
+    border: 1px solid transparent;
+    position: relative;
+  }
+  .btn .arr { width: 14px; height: 1px; background: currentColor; position: relative; transition: all .25s var(--ease); }
+  .btn .arr::after { content: ""; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+  .btn:hover .arr { width: 22px; }
+
+  .btn.primary { background: var(--orange); color: var(--black); }
+  .btn.primary:hover { background: var(--warm); }
+  .btn.secondary { border-color: var(--warm); color: var(--warm); }
+  .btn.secondary:hover { background: var(--warm); color: var(--black); }
+  .btn.ghost { color: var(--warm-dim); }
+  .btn.ghost:hover { color: var(--orange); }
+  .btn.tiny { padding: 8px 14px; font-size: 10px; letter-spacing: 0.12em; }
+
+  /* ─ Tags / Pills ─ */
+  .tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 12px;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: 1px solid var(--line);
+    color: var(--warm-dim);
+  }
+  .tag.on { border-color: var(--orange); color: var(--orange); background: rgba(249,115,22,0.06); }
+  .tag.solid { background: var(--orange); color: var(--black); border-color: var(--orange); }
+  .tag .dot { width: 6px; height: 6px; background: currentColor; border-radius: 50% !important; }
+  .tag.live .dot { background: var(--orange); animation: pulse 2.4s infinite; }
+
+  /* ─ Inputs ─ */
+  .field {
+    display: flex; flex-direction: column; gap: 6px;
+    flex: 1; min-width: 200px;
+  }
+  .field label {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--warm-faint);
+  }
+  .field input, .field textarea {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-bottom: 1px solid var(--warm-faint);
+    padding: 12px 14px;
+    color: var(--warm);
+    font-family: var(--f-sans);
+    transition: all .25s var(--ease);
+    outline: none;
+  }
+  .field input:focus, .field textarea:focus {
+    border-color: var(--orange);
+  }
+  .field input::placeholder { color: var(--warm-faint); }
+
+  /* ─ Card ─ */
+  .card {
+    border: 1px solid var(--line);
+    padding: 24px;
+    display: flex; flex-direction: column; gap: 14px;
+    transition: border-color .3s var(--ease), background .3s var(--ease);
+    flex: 1; min-width: 220px;
+  }
+  .card:hover { border-color: var(--orange); }
+  .card .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .card .num {
+    font-family: var(--f-display);
+    font-size: 56px;
+    color: var(--orange);
+    line-height: 0.9;
+  }
+  .card .meta {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: right;
+  }
+  .card .h {
+    font-family: var(--f-serif);
+    font-size: 18px;
+    color: var(--warm);
+    line-height: 1.5;
+  }
+  .card .d {
+    font-size: 13px;
+    color: var(--warm-dim);
+    line-height: 1.7;
+  }
+
+  /* ============================================================
+     DATA DENSITY
+     ============================================================ */
+  .data-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .data-strip > div {
+    padding: 56px 32px;
+    border-right: 1px solid var(--line);
+    position: relative;
+  }
+  .data-strip > div:last-child { border-right: 0; }
+  .data-strip .idx {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.16em;
+    margin-bottom: 24px;
+  }
+  .data-strip .n {
+    font-family: var(--f-display);
+    font-size: clamp(72px, 7vw, 120px);
+    line-height: 0.86;
+    color: var(--warm);
+    letter-spacing: 0.005em;
+  }
+  .data-strip .n .plus { color: var(--orange); }
+  .data-strip .l-en {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    color: var(--warm-dim);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-top: 18px;
+  }
+  .data-strip .l-cn {
+    font-family: var(--f-serif);
+    font-size: 14px;
+    color: var(--warm-dim);
+    margin-top: 6px;
+  }
+
+  /* ============================================================
+     MOTION
+     ============================================================ */
+  .motion-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .motion-curve {
+    background: var(--black);
+    padding: 40px;
+    position: relative;
+  }
+  .motion-curve svg { width: 100%; height: auto; display: block; }
+  .motion-curve .formula {
+    font-family: var(--f-mono);
+    font-size: 14px;
+    color: var(--orange);
+    margin-top: 24px;
+  }
+  .motion-curve .label {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .motion-list { background: var(--black); padding: 0; }
+  .motion-item {
+    padding: 24px 32px;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 80px 100px;
+    align-items: center;
+    gap: 16px;
+    cursor: none;
+    transition: background .2s var(--ease);
+  }
+  .motion-item:last-child { border-bottom: 0; }
+  .motion-item:hover { background: rgba(249,115,22,0.04); }
+  .motion-item .name {
+    font-family: var(--f-mono);
+    font-size: 13px;
+    color: var(--warm);
+  }
+  .motion-item .name span {
+    display: block;
+    font-family: var(--f-serif);
+    font-size: 12px;
+    color: var(--warm-dim);
+    margin-top: 4px;
+  }
+  .motion-item .dur {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    color: var(--orange);
+  }
+  .motion-item .play {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    text-align: right;
+  }
+  .motion-demo {
+    margin-top: 32px;
+    height: 80px;
+    border: 1px solid var(--line);
+    position: relative;
+    overflow: hidden;
+  }
+  .motion-demo .ball {
+    position: absolute;
+    top: 50%;
+    left: 24px;
+    width: 14px; height: 14px;
+    background: var(--orange);
+    border-radius: 50% !important;
+    transform: translateY(-50%);
+    animation: slide 3.2s var(--ease) infinite;
+  }
+  @keyframes slide {
+    0%   { left: 24px; }
+    50%  { left: calc(100% - 38px); }
+    100% { left: 24px; }
+  }
+
+  /* ============================================================
+     SLOGAN ANCHOR
+     ============================================================ */
+  .slogan {
+    padding: 200px 0 220px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .slogan-mark {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    margin-bottom: 80px;
+    display: flex; align-items: center; justify-content: center; gap: 16px;
+  }
+  .slogan-mark::before, .slogan-mark::after {
+    content: ""; display: block;
+    width: 32px; height: 1px;
+    background: var(--warm-faint);
+  }
+  .slogan-text {
+    font-family: var(--f-serif);
+    font-size: clamp(28px, 3vw, 44px);
+    line-height: 1.45;
+    font-style: italic;
+    font-weight: 400;
+    max-width: 18ch;
+    margin: 0 auto;
+  }
+  .slogan-text .dim { color: var(--warm-dim); display: block; }
+  .slogan-text .end {
+    color: var(--orange);
+    font-weight: 700;
+    font-size: 1.5em;
+    line-height: 1.1;
+    display: block;
+    margin-top: 16px;
+    letter-spacing: -0.005em;
+  }
+  .slogan-sig {
+    margin-top: 80px;
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+  }
+
+  /* ============================================================
+     DO / DON'T
+     ============================================================ */
+  .do-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--line);
+  }
+  .do-col { padding: 40px; }
+  .do-col.do { border-right: 1px solid var(--line); }
+  .do-col h3 {
+    font-family: var(--f-display);
+    font-size: 32px;
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+    display: flex; align-items: baseline; gap: 12px;
+  }
+  .do-col.do h3 { color: var(--orange); }
+  .do-col.dont h3 { color: var(--warm-faint); }
+  .do-col h3 .ch {
+    font-family: var(--f-serif);
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .do-col ul { list-style: none; margin-top: 32px; }
+  .do-col li {
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 16px 1fr;
+    gap: 16px;
+    align-items: baseline;
+  }
+  .do-col li:last-child { border-bottom: 1px solid var(--line); }
+  .do-col li .mark {
+    font-family: var(--f-mono);
+    font-size: 14px;
+    line-height: 1;
+  }
+  .do-col.do li .mark { color: var(--orange); }
+  .do-col.dont li .mark { color: var(--warm-faint); text-decoration: line-through; }
+  .do-col li .text {
+    font-family: var(--f-serif);
+    font-size: 16px;
+    color: var(--warm);
+    line-height: 1.5;
+  }
+  .do-col.dont li .text { color: var(--warm-dim); text-decoration: line-through; text-decoration-color: rgba(168, 162, 158, 0.4); }
+
+  /* ============================================================
+     FOOTER
+     ============================================================ */
+  footer {
+    padding: 80px 0 48px;
+    border-top: 1px solid var(--line);
+    background: var(--black);
+  }
+  footer .wrap {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 80px;
+  }
+  footer .brand-mark {
+    font-family: var(--f-display);
+    font-size: 80px;
+    line-height: 0.9;
+    letter-spacing: 0.005em;
+  }
+  footer .brand-mark .o { color: var(--orange); }
+  footer .col h4 {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--warm-faint);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  footer .col li {
+    list-style: none;
+    padding: 6px 0;
+    font-family: var(--f-sans);
+    font-size: 13px;
+    color: var(--warm-dim);
+  }
+  footer .col li:hover { color: var(--orange); }
+  footer .baseline {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+    display: flex; justify-content: space-between;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* ============================================================
+     PLANETARY SYSTEM · 从月球延展到太阳系
+     ============================================================ */
+  .planets-section { padding: 140px 0 160px; border-top: 1px solid var(--line); position: relative; overflow: hidden; }
+  .planets-section .anchor-bg {
+    position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+  }
+  .planets-section .anchor-bg span {
+    position: absolute;
+    font-family: var(--f-display);
+    font-size: clamp(180px, 26vw, 380px);
+    line-height: 0.85;
+    color: var(--warm);
+    opacity: 0.035;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    user-select: none;
+    top: 30%; right: -6%;
+  }
+
+  /* ── Orbit map ── */
+  .orbit-map {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    margin: 80px 0 100px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .orbit-map .sun-core {
+    position: absolute;
+    left: 60px; top: 50%; transform: translateY(-50%);
+    width: 180px; height: 180px;
+    border-radius: 50% !important;
+    background:
+      radial-gradient(circle at 35% 35%, #FFE4A8 0%, #FFB347 22%, #F97316 45%, #C2410C 75%, #4A1604 100%);
+    box-shadow:
+      0 0 60px rgba(249, 115, 22, 0.4),
+      0 0 140px rgba(249, 115, 22, 0.18),
+      inset -30px -30px 80px rgba(0,0,0,0.4);
+    z-index: 4;
+  }
+  .orbit-map .sun-core::after {
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50% !important;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.7' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/></svg>");
+    mix-blend-mode: overlay;
+    opacity: 0.45;
+  }
+  .orbit-map .orbit {
+    position: absolute;
+    left: 150px; top: 50%; transform: translateY(-50%);
+    border: 1px solid rgba(168, 162, 158, 0.10);
+    border-radius: 50% !important;
+    border-left-color: rgba(168, 162, 158, 0.18);
+    border-top-color: rgba(168, 162, 158, 0.18);
+    transform-origin: 0 50%;
+  }
+  .orbit-map .orbit-1 { width: 240px;  height: 240px;  margin-top: -120px; }
+  .orbit-map .orbit-2 { width: 360px;  height: 360px;  margin-top: -180px; }
+  .orbit-map .orbit-3 { width: 500px;  height: 500px;  margin-top: -250px; }
+  .orbit-map .orbit-4 { width: 640px;  height: 640px;  margin-top: -320px; }
+  .orbit-map .orbit-5 { width: 820px;  height: 820px;  margin-top: -410px; }
+  .orbit-map .orbit-6 { width: 1040px; height: 1040px; margin-top: -520px; }
+  .orbit-map .orbit-7 { width: 1300px; height: 1300px; margin-top: -650px; }
+
+  .orbit-planet {
+    position: absolute;
+    border-radius: 50% !important;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+  }
+  .orbit-tag {
+    position: absolute;
+    transform: translate(-50%, 0);
+    margin-top: 18px;
+    font-family: var(--f-mono);
+    font-size: 9px;
+    color: var(--warm-faint);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 3;
+  }
+  .orbit-tag b { color: var(--warm-dim); font-weight: 400; display: block; margin-bottom: 2px; font-size: 10px; }
+
+  /* ── Planet detail grid ── */
+  .planets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .planet-cell {
+    background: var(--black);
+    padding: 36px 28px 32px;
+    display: flex; flex-direction: column; gap: 20px;
+    position: relative;
+    min-height: 360px;
+  }
+  .planet-cell .num {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--warm-faint);
+  }
+  .planet-stage {
+    aspect-ratio: 1;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .planet-stage .body {
+    width: 76%; aspect-ratio: 1;
+    border-radius: 50% !important;
+    position: relative;
+    box-shadow: inset -22px -22px 56px rgba(0,0,0,0.55);
+  }
+  .planet-stage .body::before {
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50% !important;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/></svg>");
+    mix-blend-mode: overlay;
+    opacity: 0.4;
+  }
+  .planet-stage .body::after {
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50% !important;
+    box-shadow: inset 14px 14px 30px rgba(255,255,255,0.06);
+  }
+
+  /* ─ Mercury ─ */
+  .planet-mercury {
+    background:
+      radial-gradient(circle at 32% 30%, #B8B0A6 0%, #8B8278 25%, #4F4942 65%, #1F1A15 100%);
+  }
+  .planet-mercury::before {
+    background-image:
+      radial-gradient(circle at 60% 70%, rgba(0,0,0,0.4) 0%, transparent 6%),
+      radial-gradient(circle at 35% 80%, rgba(0,0,0,0.35) 0%, transparent 4%),
+      radial-gradient(circle at 70% 35%, rgba(0,0,0,0.3) 0%, transparent 3%),
+      radial-gradient(circle at 25% 50%, rgba(0,0,0,0.25) 0%, transparent 3.5%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/></svg>");
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+  }
+
+  /* ─ Venus ─ */
+  .planet-venus {
+    background:
+      radial-gradient(circle at 30% 28%, #FFE4B8 0%, #F4A261 30%, #C2410C 70%, #3A1404 100%);
+  }
+  .planet-venus::before {
+    background-image:
+      radial-gradient(ellipse 80% 8% at 50% 30%, rgba(255,255,255,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 90% 6% at 50% 55%, rgba(0,0,0,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 70% 5% at 50% 75%, rgba(255,255,255,0.12) 0%, transparent 70%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='1.4' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/></svg>");
+    mix-blend-mode: overlay;
+    opacity: 0.6;
+  }
+
+  /* ─ Earth ─ */
+  .planet-earth {
+    background:
+      radial-gradient(circle at 30% 28%, #6FA8DC 0%, #2F5F8F 35%, #0E2440 75%, #03101F 100%);
+  }
+  .planet-earth::before {
+    background-image:
+      /* continents */
+      radial-gradient(ellipse 22% 14% at 35% 38%, #3D6E3A 0%, #2A4F28 60%, transparent 70%),
+      radial-gradient(ellipse 14% 22% at 65% 55%, #4F7547 0%, #2A4F28 60%, transparent 70%),
+      radial-gradient(ellipse 18% 10% at 50% 75%, #5A7C4A 0%, transparent 70%),
+      radial-gradient(ellipse 10% 16% at 22% 65%, #3D6E3A 0%, transparent 70%),
+      /* clouds */
+      radial-gradient(ellipse 28% 6% at 45% 25%, rgba(255,255,255,0.5) 0%, transparent 70%),
+      radial-gradient(ellipse 20% 5% at 60% 70%, rgba(255,255,255,0.4) 0%, transparent 70%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='1.2' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.25'/></svg>");
+    mix-blend-mode: normal;
+    opacity: 1;
+  }
+
+  /* ─ Moon ─ (uses primary orange gradient — brand mark) */
+  .planet-moon {
+    background:
+      radial-gradient(circle at 28% 28%, #FFB37A 0%, #F97316 18%, #B8390C 55%, #2A0E04 92%);
+  }
+  .planet-moon::before {
+    background-image:
+      radial-gradient(circle at 65% 70%, rgba(0,0,0,0.4) 0%, transparent 8%),
+      radial-gradient(circle at 40% 80%, rgba(0,0,0,0.35) 0%, transparent 5%),
+      radial-gradient(circle at 75% 35%, rgba(0,0,0,0.3) 0%, transparent 4%),
+      radial-gradient(circle at 30% 55%, rgba(0,0,0,0.25) 0%, transparent 3%),
+      radial-gradient(circle at 55% 25%, rgba(0,0,0,0.2) 0%, transparent 3.5%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/></svg>");
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+  }
+
+  /* ─ Mars ─ */
+  .planet-mars {
+    background:
+      radial-gradient(circle at 30% 28%, #E07F4F 0%, #B5421A 35%, #6B1F0A 75%, #1A0604 100%);
+  }
+  .planet-mars::before {
+    background-image:
+      /* polar caps */
+      radial-gradient(ellipse 30% 8% at 50% 8%, rgba(245, 240, 232, 0.7) 0%, transparent 80%),
+      radial-gradient(ellipse 28% 6% at 50% 92%, rgba(245, 240, 232, 0.55) 0%, transparent 80%),
+      /* dark spots */
+      radial-gradient(circle at 38% 55%, rgba(60,20,8,0.5) 0%, transparent 18%),
+      radial-gradient(circle at 65% 40%, rgba(60,20,8,0.4) 0%, transparent 15%),
+      radial-gradient(circle at 25% 38%, rgba(60,20,8,0.35) 0%, transparent 12%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/></svg>");
+    mix-blend-mode: multiply;
+    opacity: 0.7;
+  }
+
+  /* ─ Jupiter ─ (banded) */
+  .planet-jupiter {
+    background:
+      radial-gradient(circle at 30% 30%, #F8E0B8 0%, #D4A574 22%, #A06840 60%, #4A2A14 100%);
+  }
+  .planet-jupiter::before {
+    background-image:
+      /* horizontal bands */
+      linear-gradient(180deg,
+        transparent 0%,
+        rgba(78,38,12,0.0) 14%,
+        rgba(78,38,12,0.45) 18%,
+        rgba(78,38,12,0.0) 23%,
+        rgba(255,220,170,0.3) 32%,
+        rgba(78,38,12,0.0) 38%,
+        rgba(110,55,20,0.5) 45%,
+        rgba(78,38,12,0.0) 52%,
+        rgba(255,220,170,0.25) 60%,
+        rgba(78,38,12,0.0) 65%,
+        rgba(78,38,12,0.4) 72%,
+        rgba(78,38,12,0.0) 80%,
+        rgba(255,220,170,0.2) 88%,
+        transparent 100%),
+      radial-gradient(ellipse 9% 5% at 35% 56%, #C2410C 0%, #6B1F0A 60%, transparent 80%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='1.6' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/></svg>");
+    mix-blend-mode: normal;
+    opacity: 0.95;
+  }
+
+  /* ─ Saturn ─ with rings */
+  .planet-stage.saturn-stage { overflow: visible; }
+  .planet-saturn {
+    background:
+      radial-gradient(circle at 30% 28%, #F0DAB5 0%, #C9A878 28%, #8B6840 65%, #2E1F12 100%);
+  }
+  .planet-saturn::before {
+    background-image:
+      linear-gradient(180deg,
+        transparent 0%,
+        rgba(110,72,40,0.2) 30%,
+        rgba(110,72,40,0.0) 35%,
+        rgba(110,72,40,0.3) 50%,
+        rgba(110,72,40,0.0) 60%,
+        rgba(110,72,40,0.25) 78%,
+        transparent 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='1.2' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/></svg>");
+    mix-blend-mode: overlay;
+    opacity: 0.55;
+  }
+  .saturn-ring {
+    position: absolute;
+    width: 130%; height: 22%;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%) rotate(-18deg);
+    border-radius: 50% !important;
+    background:
+      radial-gradient(ellipse 50% 50% at 50% 50%,
+        transparent 38%,
+        rgba(168, 140, 100, 0.0) 40%,
+        rgba(168, 140, 100, 0.7) 44%,
+        rgba(110, 88, 60, 0.0) 49%,
+        rgba(220, 195, 150, 0.85) 54%,
+        rgba(110, 88, 60, 0.0) 60%,
+        rgba(168, 140, 100, 0.5) 64%,
+        transparent 70%);
+    pointer-events: none;
+    z-index: 2;
+  }
+  .saturn-ring.front {
+    z-index: 4;
+    clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+  }
+  .saturn-ring.back {
+    z-index: 1;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+  }
+
+  .planet-cell .meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 16px;
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+  .planet-cell .meta .k { color: var(--warm-faint); text-transform: uppercase; letter-spacing: 0.14em; }
+  .planet-cell .meta .v { color: var(--warm); text-align: right; }
+  .planet-cell .meta .v.o { color: var(--orange); }
+  .planet-cell .name {
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .planet-cell .name .en {
+    font-family: var(--f-display);
+    font-size: 26px;
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    color: var(--warm);
+  }
+  .planet-cell .name .cn {
+    font-family: var(--f-serif);
+    font-size: 13px;
+    color: var(--warm-dim);
+  }
+
+  /* ── Mission map · 产品对应行星 ── */
+  .mission-map {
+    margin-top: 80px;
+    border: 1px solid var(--line);
+  }
+  .mission-row {
+    display: grid;
+    grid-template-columns: 80px 80px 1.4fr 2fr 100px;
+    align-items: center;
+    padding: 24px 32px;
+    border-top: 1px solid var(--line);
+    gap: 24px;
+    transition: background .25s var(--ease);
+  }
+  .mission-row:first-child { border-top: 0; }
+  .mission-row:hover { background: rgba(249,115,22,0.04); }
+  .mission-row .mini {
+    width: 56px; height: 56px;
+    border-radius: 50% !important;
+    box-shadow: inset -8px -8px 18px rgba(0,0,0,0.5);
+    position: relative;
+  }
+  .mission-row .idx {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--warm-faint);
+    letter-spacing: 0.16em;
+  }
+  .mission-row .product {
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .mission-row .product .pn {
+    font-family: var(--f-display);
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .mission-row .product .pc {
+    font-family: var(--f-serif);
+    font-size: 13px;
+    color: var(--warm-dim);
+  }
+  .mission-row .desc {
+    font-size: 13px;
+    color: var(--warm-dim);
+    line-height: 1.6;
+  }
+  .mission-row .stat {
+    text-align: right;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--orange);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 1100px) {
+    .orbit-map { display: none; }
+    .planets-grid { grid-template-columns: repeat(2, 1fr); }
+    .mission-row { grid-template-columns: 56px 1fr; gap: 16px; padding: 20px; }
+    .mission-row .idx, .mission-row .desc, .mission-row .stat { display: none; }
+  }
+
+  /* ============================================================
+     SCROLL REVEAL
+     ============================================================ */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  /* ============================================================
+     RESPONSIVE
+     ============================================================ */
+  @media (max-width: 900px) {
+    .s-head { grid-template-columns: 1fr; gap: 16px; }
+    .hero .wrap { grid-template-columns: 1fr; }
+    .moon-stage { max-width: 380px; margin: 0 auto; }
+    .colors { grid-template-columns: 1fr 1fr; }
+    .swatch.orange { grid-row: auto; aspect-ratio: 1.4; }
+    .color-rules { grid-template-columns: 1fr; }
+    .type-row { grid-template-columns: 1fr; }
+    .type-row .label, .type-row .specs { border: 0; border-bottom: 1px solid var(--line); }
+    .type-row .specimen.bebas { font-size: 56px; }
+    .type-scale { grid-template-columns: repeat(3, 1fr); }
+    .shape-grid, .comp-grid, .motion-grid, .do-grid { grid-template-columns: 1fr; }
+    .data-strip { grid-template-columns: 1fr 1fr; }
+    .data-strip > div:nth-child(2) { border-right: 0; }
+    .data-strip > div:nth-child(1), .data-strip > div:nth-child(2) { border-bottom: 1px solid var(--line); }
+    footer .wrap { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ╔══════════ CUSTOM CURSOR ══════════╗ -->
+<div class="cursor-ring" id="cursorRing" style="transform: translate(852.424px, 425.67px) translate(-50%, -50%);"></div>
+<div class="cursor-dot" id="cursorDot" style="transform: translate(506px, 703px) translate(-50%, -50%);"></div>
+
+<!-- ╔══════════ NAV ══════════╗ -->
+<nav class="top">
+  <div class="wrap">
+    <div class="nav-logo">
+      <img src="./MOONBOT SPACE — Design System_files/moonbot-logo.svg" alt="MOONBOT SPACE">
+    </div>
+    <div class="nav-links">
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#brand">Brand</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#color">Color</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#type">Type</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#shape">Shape</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#components">Components</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#motion">Motion</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#planets">System</a>
+      <a href="https://af03b672-8cb4-4c7c-ae9e-5d7109f8a35f.claudeusercontent.com/v1/design/projects/af03b672-8cb4-4c7c-ae9e-5d7109f8a35f/serve/MOONBOT%20SPACE%20Design%20System.html?t=18c6e8e82ad7333c3a813bb07bd3121318bfedd992d9d232d62d516586f0334d.1b1126ea-6570-4e44-abd5-4e7d889d3342.14723385-ff66-4e94-966b-bc38d852deae.1777143718#voice">Voice</a>
+    </div>
+    <div class="nav-meta"><span class="dot"></span>v1.0 · 2026</div>
+  </div>
+</nav>
+
+<!-- ╔══════════ HERO ══════════╗ -->
+<section class="hero" id="brand">
+  <div class="hero-anchor">
+    <span class="a1">FRONTIER</span>
+    <span class="a2">MOONBOT</span>
+  </div>
+
+  <div class="wrap">
+    <div>
+      <div class="hero-meta">MOONBOT&nbsp;SPACE · DESIGN&nbsp;SYSTEM · v1.0</div>
+      <h1 class="hero-h1">
+        MAKE<br>
+        ROBOTICS<br>
+        <span class="orange">REAL.</span>
+        <span class="dim">探月具身智能社区</span>
+      </h1>
+      <p class="hero-sub">
+        中国具身智能领域<b>人才与项目密度最高</b>的精英社区。
+        生于清华，连接全球顶尖高校与产业方，
+        推动具身智能从论文走向产品，从产品走向产业——
+        做"具身智能领域的 <b>Y Combinator</b>"。
+      </p>
+      <div class="hero-stats">
+        <div><div class="n">10,000<span style="color:var(--orange)">+</span></div><div class="l">Members</div></div>
+        <div><div class="n">300<span style="color:var(--orange)">+</span></div><div class="l">PhDs</div></div>
+        <div><div class="n">200<span style="color:var(--orange)">+</span></div><div class="l">Companies</div></div>
+      </div>
+    </div>
+
+    <div class="moon-stage">
+      <div class="moon-coord tl">LAT&nbsp;&nbsp;39.9042° N</div>
+      <div class="moon-coord tr">LON&nbsp;&nbsp;116.4074° E</div>
+      <div class="moon-coord bl">ORIGIN&nbsp;·&nbsp;THU</div>
+      <div class="moon-orbit"></div>
+      <div class="moon"></div>
+      <div class="moon-label">MOONBOT&nbsp;·&nbsp;PRIMARY&nbsp;MARK</div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ COLOR ══════════╗ -->
+<section class="s" id="color">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">01 / COLOR</div>
+      <div class="s-title">
+        <div class="s-title-en">THREE COLORS. NO MORE.</div>
+        <div class="s-title-cn">仅三色 — 克制是高级感的来源</div>
+        <div class="s-desc">整站只有三种色调存在：探月橙是唯一彩色，仅用于强调、数字、CTA 与 Slogan 末句。暖白是主文字色，近黑是页面底色。禁用蓝、绿、紫、红；禁用渐变背景（除 Logo 内置渐变）。</div>
+      </div>
+    </div>
+
+    <div class="colors reveal in">
+      <div class="swatch orange">
+        <div>
+          <div class="role">PRIMARY · 唯一彩色</div>
+        </div>
+        <div>
+          <div class="name">MOONBOT ORANGE</div>
+          <div class="cn">探月橙</div>
+          <div class="meta">#F97316 · oklch(70% 0.19 50)<br>RGB&nbsp;249&nbsp;115&nbsp;22</div>
+        </div>
+      </div>
+      <div class="swatch warm">
+        <div><div class="role">TEXT · 主文字色</div></div>
+        <div>
+          <div class="name">WARM WHITE</div>
+          <div class="cn">暖白</div>
+          <div class="meta">#F5F0E8</div>
+        </div>
+      </div>
+      <div class="swatch warm-dim">
+        <div><div class="role">TEXT/2 · 次级</div></div>
+        <div>
+          <div class="name">WARM 60</div>
+          <div class="cn">暖白&nbsp;60%</div>
+          <div class="meta">#A8A29E</div>
+        </div>
+      </div>
+      <div class="swatch black">
+        <div><div class="role">SURFACE · 底色</div></div>
+        <div>
+          <div class="name">NEAR BLACK</div>
+          <div class="cn">近黑</div>
+          <div class="meta">#080808</div>
+        </div>
+      </div>
+      <div class="swatch line">
+        <div><div class="role">LINE · 分隔</div></div>
+        <div>
+          <div class="name">HAIRLINE</div>
+          <div class="cn">线性</div>
+          <div class="meta">#1F1D1B · 1px</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-rules reveal in">
+      <div>
+        <div class="num">5%</div>
+        <div class="h">橙色用量上限</div>
+        <div class="d">探月橙在任意视口出现的面积不应超过 5%。它是锚点，不是底色。一旦超过，品牌立刻"娱乐化"。</div>
+      </div>
+      <div>
+        <div class="num">0</div>
+        <div class="h">禁用色彩数</div>
+        <div class="d">禁用蓝、绿、紫、红等任何其他色彩。禁用渐变背景。Logo 内置的橙色渐变是唯一例外。</div>
+      </div>
+      <div>
+        <div class="num">×3</div>
+        <div class="h">仅三色构成</div>
+        <div class="d">所有页面均由 探月橙 / 暖白 / 近黑 三色构成。这是探月与所有"温暖友好型"品牌最大的视觉差异。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ TYPOGRAPHY ══════════╗ -->
+<section class="s" id="type">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">02 / TYPOGRAPHY</div>
+      <div class="s-title">
+        <div class="s-title-en">BILINGUAL BY DESIGN</div>
+        <div class="s-title-cn">中英双语混排 — 中文主导内容层，英文主导气场层</div>
+        <div class="s-desc">四款字体各司其职。Bebas Neue 用于大标题与全大写英文锚点；Noto Serif SC 是中文衬线，承担仪式感；Space Mono 是技术感等宽字，用于标注、日期、数据单位；Noto Sans SC 柔化长篇阅读体验。</div>
+      </div>
+    </div>
+
+    <div class="type-grid reveal in">
+      <div class="type-row">
+        <div class="label">
+          <div class="role">DISPLAY · 大标题</div>
+          <div class="fam">Bebas Neue</div>
+        </div>
+        <div class="specimen bebas">MAKE ROBOTICS REAL</div>
+        <div class="specs">
+          <div>WEIGHT&nbsp;·&nbsp;<span>Regular 400</span></div>
+          <div>USAGE&nbsp;·&nbsp;<span>H1 / 数字 / 锚点字</span></div>
+          <div>TRACKING&nbsp;·&nbsp;<span>0.005em</span></div>
+        </div>
+      </div>
+      <div class="type-row">
+        <div class="label">
+          <div class="role">SERIF · 中文标题</div>
+          <div class="fam">Noto Serif SC</div>
+        </div>
+        <div class="specimen serif">前沿、克制、硬核、仪式感<br>这是探月。</div>
+        <div class="specs">
+          <div>WEIGHT&nbsp;·&nbsp;<span>500 / 700</span></div>
+          <div>USAGE&nbsp;·&nbsp;<span>中文标题 / 引用 / Slogan</span></div>
+          <div>LINE&nbsp;·&nbsp;<span>1.45</span></div>
+        </div>
+      </div>
+      <div class="type-row">
+        <div class="label">
+          <div class="role">MONO · 标注</div>
+          <div class="fam">Space Mono</div>
+        </div>
+        <div class="specimen mono">
+          [ FRONTIER ] · 2026.04.25 · BEIJING<br>
+          model = pi-zero / dataset = 1.2M episodes<br>
+          status&nbsp;·&nbsp;<span style="color:var(--orange)">SHIPPING</span>
+        </div>
+        <div class="specs">
+          <div>WEIGHT&nbsp;·&nbsp;<span>400 / 700</span></div>
+          <div>USAGE&nbsp;·&nbsp;<span>日期 / ID / 单位 / 标注</span></div>
+          <div>TRACKING&nbsp;·&nbsp;<span>0.04em → 0.16em</span></div>
+        </div>
+      </div>
+      <div class="type-row">
+        <div class="label">
+          <div class="role">SANS · 正文</div>
+          <div class="fam">Noto Sans SC</div>
+        </div>
+        <div class="specimen sans">
+          我们生于清华，连接全球顶尖高校。聚合 10,000+ 精英会员、300+ 具身博士、100+ 投资机构、200+ 机器人公司，推动中国乃至全球具身智能产业发展。
+        </div>
+        <div class="specs">
+          <div>WEIGHT&nbsp;·&nbsp;<span>300 / 400 / 500</span></div>
+          <div>USAGE&nbsp;·&nbsp;<span>卡片描述 / 长文阅读</span></div>
+          <div>LINE&nbsp;·&nbsp;<span>1.75</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="type-scale reveal in" style="margin-top:32px">
+      <div><div class="num" style="font-size:96px">132</div><div class="px">DISPLAY · PX</div></div>
+      <div><div class="num" style="font-size:64px">88</div><div class="px">H1 · PX</div></div>
+      <div><div class="num" style="font-size:48px">56</div><div class="px">H2 · PX</div></div>
+      <div><div class="num" style="font-size:36px">32</div><div class="px">H3 · PX</div></div>
+      <div><div class="num" style="font-size:24px">17</div><div class="px">BODY · PX</div></div>
+      <div><div class="num" style="font-size:16px">11</div><div class="px">META · PX</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ SHAPE / SPACING ══════════╗ -->
+<section class="s" id="shape">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">03 / SHAPE &amp; SPACE</div>
+      <div class="s-title">
+        <div class="s-title-en">RIGHT ANGLES. ALWAYS.</div>
+        <div class="s-title-cn">所有元素直角 — 这是探月与温暖品牌的最大差异</div>
+        <div class="s-desc">所有卡片、按钮、标签、输入框都是规整的矩形。border-radius 永远等于 0。这一条规则会被全局选择器强制执行——没有例外。</div>
+      </div>
+    </div>
+
+    <div class="shape-grid reveal in">
+      <div class="shape-cell">
+        <div class="lab"><b>DO</b>&nbsp;&nbsp;border-radius: 0</div>
+        <div class="demo">
+          <div class="b solid"></div>
+          <div class="b"></div>
+          <div class="b empty"></div>
+        </div>
+        <div class="lab" style="color:var(--warm-faint)">规整 / 直角 / 工业感</div>
+      </div>
+      <div class="shape-cell bad">
+        <div class="lab"><b>DON'T</b>&nbsp;&nbsp;border-radius: 16px</div>
+        <div class="demo">
+          <div class="b solid"></div>
+          <div class="b"></div>
+          <div class="b empty"></div>
+        </div>
+        <div class="lab">圆角 → 立刻"温暖友好化"</div>
+      </div>
+    </div>
+
+    <div class="space-scale reveal in">
+      <div class="space-row"><div class="key">SPACE / 1</div><div class="bar" style="width:4px"></div><div class="px">4 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 2</div><div class="bar" style="width:8px"></div><div class="px">8 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 3</div><div class="bar" style="width:16px"></div><div class="px">16 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 4</div><div class="bar" style="width:24px"></div><div class="px">24 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 5</div><div class="bar" style="width:32px"></div><div class="px">32 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 6</div><div class="bar" style="width:48px"></div><div class="px">48 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 7</div><div class="bar" style="width:64px"></div><div class="px">64 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 8</div><div class="bar" style="width:120px"></div><div class="px">120 px</div></div>
+      <div class="space-row"><div class="key">SPACE / 9</div><div class="bar" style="width:200px"></div><div class="px">200 px</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ COMPONENTS ══════════╗ -->
+<section class="s" id="components">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">04 / COMPONENTS</div>
+      <div class="s-title">
+        <div class="s-title-en">THE ATOMIC LAYER</div>
+        <div class="s-title-cn">原子组件 — 严守色彩与形状约束</div>
+        <div class="s-desc">每个组件都遵守相同的三色规则与直角形状。Hover 状态使用统一的 cubic-bezier 缓动。所有交互反馈都通过 1px 边框颜色 + 探月橙完成。</div>
+      </div>
+    </div>
+
+    <div class="comp-grid reveal in">
+      <!-- Buttons -->
+      <div class="comp-cell">
+        <div class="head"><div class="t">BUTTONS</div><div class="id">/ btn</div></div>
+        <div class="row">
+          <button class="btn primary">Apply <span class="arr"></span></button>
+          <button class="btn secondary">View Spec <span class="arr"></span></button>
+          <button class="btn ghost">Read more <span class="arr"></span></button>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <button class="btn primary tiny">JOIN</button>
+          <button class="btn secondary tiny">DOWNLOAD</button>
+          <button class="btn ghost tiny">CANCEL</button>
+        </div>
+      </div>
+
+      <!-- Tags -->
+      <div class="comp-cell">
+        <div class="head"><div class="t">TAGS &amp; STATUS</div><div class="id">/ tag</div></div>
+        <div class="row">
+          <span class="tag live"><span class="dot"></span>Live</span>
+          <span class="tag on">Frontier · 2026</span>
+          <span class="tag">Embodied AI</span>
+          <span class="tag">Investor</span>
+          <span class="tag solid">Y/C OF ROBOTICS</span>
+        </div>
+        <div class="row">
+          <span class="tag">PHD</span>
+          <span class="tag">Tsinghua</span>
+          <span class="tag">Stanford</span>
+          <span class="tag">CMU</span>
+          <span class="tag">MIT</span>
+        </div>
+      </div>
+
+      <!-- Inputs -->
+      <div class="comp-cell">
+        <div class="head"><div class="t">INPUTS</div><div class="id">/ field</div></div>
+        <div class="row">
+          <div class="field">
+            <label>Name · 姓名</label>
+            <input placeholder="e.g. 王明玥">
+          </div>
+          <div class="field">
+            <label>Affiliation · 机构</label>
+            <input placeholder="e.g. Tsinghua University">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field" style="flex:1">
+            <label>One sentence on what you're building</label>
+            <input placeholder="A general-purpose dexterous manipulation policy.">
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div class="comp-cell">
+        <div class="head"><div class="t">DATA CARDS</div><div class="id">/ card</div></div>
+        <div class="row" style="align-items:stretch">
+          <div class="card">
+            <div class="top">
+              <div class="num">300<span style="color:var(--orange)">+</span></div>
+              <div class="meta">PHD · 2026</div>
+            </div>
+            <div class="h">具身博士在场</div>
+            <div class="d">来自全球顶尖院校的具身博士，构成中国密度最高的研究网络。</div>
+          </div>
+          <div class="card">
+            <div class="top">
+              <div class="num">¥3<span style="color:var(--orange)">B+</span></div>
+              <div class="meta">CAPITAL · POOL</div>
+            </div>
+            <div class="h">机构资本池</div>
+            <div class="d">100+ 投资机构活跃配置，覆盖天使到 Pre-IPO 全阶段。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ DATA DENSITY ══════════╗ -->
+<section class="s" style="padding:80px 0">
+  <div class="wrap">
+    <div class="s-head reveal in" style="margin-bottom:48px">
+      <div class="s-num">05 / DATA DENSITY</div>
+      <div class="s-title">
+        <div class="s-title-en">NUMBERS DO THE TALKING</div>
+        <div class="s-title-cn">高密度数据感 — 用 Bebas Neue 大字号呈现关键数字</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap reveal in">
+    <div class="data-strip">
+      <div>
+        <div class="idx">[ 01 ]</div>
+        <div class="n">10,000<span class="plus">+</span></div>
+        <div class="l-en">ELITE MEMBERS</div>
+        <div class="l-cn">精英会员</div>
+      </div>
+      <div>
+        <div class="idx">[ 02 ]</div>
+        <div class="n">300<span class="plus">+</span></div>
+        <div class="l-en">EMBODIED PHDS</div>
+        <div class="l-cn">具身博士</div>
+      </div>
+      <div>
+        <div class="idx">[ 03 ]</div>
+        <div class="n">18</div>
+        <div class="l-en">TECH SUB-COMMUNITIES</div>
+        <div class="l-cn">深度技术社群</div>
+      </div>
+      <div>
+        <div class="idx">[ 04 ]</div>
+        <div class="n">200<span class="plus">+</span></div>
+        <div class="l-en">ROBOTICS COMPANIES</div>
+        <div class="l-cn">机器人公司</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ MOTION ══════════╗ -->
+<section class="s" id="motion">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">06 / MOTION</div>
+      <div class="s-title">
+        <div class="s-title-en">ONE EASING. ONE SOUL.</div>
+        <div class="s-title-cn">唯一缓动 — 仪式感来自一致的节奏</div>
+        <div class="s-desc">所有动效共享一条 cubic-bezier 曲线。月球出场是开场仪式；文字 fadeUp 是节拍器；scroll-snap 是分句符号。禁用粒子、3D 翻转、抖动、弹跳——任何"卡通化"动效。</div>
+      </div>
+    </div>
+
+    <div class="motion-grid reveal in">
+      <div class="motion-curve">
+        <div class="label">PRIMARY EASING · 主入场曲线</div>
+        <svg viewBox="0 0 320 200" stroke-linecap="round">
+          <!-- grid -->
+          <line x1="0" y1="180" x2="320" y2="180" stroke="#1F1D1B" stroke-width="1"></line>
+          <line x1="40" y1="0" x2="40" y2="200" stroke="#1F1D1B" stroke-width="1"></line>
+          <!-- start/end points -->
+          <line x1="40" y1="180" x2="280" y2="20" stroke="#1F1D1B" stroke-width="1" stroke-dasharray="2 4"></line>
+          <!-- control points -->
+          <line x1="40" y1="180" x2="78" y2="20" stroke="#57534E" stroke-width="1"></line>
+          <line x1="280" y1="20" x2="112" y2="-12" stroke="#57534E" stroke-width="1"></line>
+          <!-- the curve -->
+          <path d="M 40 180 C 78 20, 112 -12, 280 20" stroke="#F97316" stroke-width="2" fill="none"></path>
+          <!-- handles -->
+          <circle cx="40" cy="180" r="4" fill="#F5F0E8"></circle>
+          <circle cx="280" cy="20" r="4" fill="#F5F0E8"></circle>
+          <circle cx="78" cy="20" r="3" fill="#F97316"></circle>
+          <circle cx="112" cy="-12" r="3" fill="#F97316"></circle>
+          <!-- labels -->
+          <text x="50" y="196" font-family="Space Mono, monospace" font-size="9" fill="#57534E">0,1</text>
+          <text x="252" y="196" font-family="Space Mono, monospace" font-size="9" fill="#57534E">1,0</text>
+        </svg>
+        <div class="formula">cubic-bezier(0.16, 1, 0.3, 1)</div>
+        <div class="motion-demo">
+          <div class="ball"></div>
+        </div>
+      </div>
+
+      <div class="motion-list">
+        <div class="motion-item">
+          <div class="name">moonReveal<span>月球出场 / 从下方升起</span></div>
+          <div class="dur">2.4s</div>
+          <div class="play">CEREMONY</div>
+        </div>
+        <div class="motion-item">
+          <div class="name">fadeUp<span>文字入场 / 上升 20px 后淡入</span></div>
+          <div class="dur">1.0s</div>
+          <div class="play">RHYTHM</div>
+        </div>
+        <div class="motion-item">
+          <div class="name">scrollSnap<span>整段 viewport 停顿</span></div>
+          <div class="dur">—</div>
+          <div class="play">PUNCTUATION</div>
+        </div>
+        <div class="motion-item">
+          <div class="name">cursorLerp<span>橙色光标惯性跟随</span></div>
+          <div class="dur">0.12</div>
+          <div class="play">PRESENCE</div>
+        </div>
+        <div class="motion-item">
+          <div class="name">hoverSweep<span>按钮箭头延长 8px</span></div>
+          <div class="dur">0.25s</div>
+          <div class="play">FEEDBACK</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ PLANETARY SYSTEM ══════════╗ -->
+<section class="planets-section" id="planets">
+  <div class="anchor-bg"><span>SYSTEM</span></div>
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">EXTENDED · IMAGERY</div>
+      <div class="s-title">
+        <div class="s-title-en">FROM ONE MOON TO A SYSTEM.</div>
+        <div class="s-title-cn">从一颗月球，扩展到一整个太阳系</div>
+        <div class="s-desc">月球是品牌的原点。当产品矩阵扩展，视觉语汇也随之延展——七大星体构成探月的图像层。每一颗对应一个产品坐标。星体是品牌唯一允许"有色"的元素，但仍需符合三色构成的精神：暖色调主导，冷色仅在地球出现。</div>
+      </div>
+    </div>
+
+    <!-- ── Orbit map ── -->
+    <div class="orbit-map reveal in" aria-hidden="true">
+      <div class="sun-core"></div>
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+      <div class="orbit orbit-3"></div>
+      <div class="orbit orbit-4"></div>
+      <div class="orbit orbit-5"></div>
+      <div class="orbit orbit-6"></div>
+      <div class="orbit orbit-7"></div>
+
+      <!-- Mercury · 水星 -->
+      <div class="orbit-planet" style="left:268px; top:50%; width:14px; height:14px; background: radial-gradient(circle at 30% 30%, #B8B0A6, #4F4942 70%, #1F1A15);"></div>
+      <div class="orbit-tag" style="left:268px; top:calc(50% + 8px);"><b>MERCURY</b>水星 · 找人</div>
+
+      <!-- Venus · 金星 -->
+      <div class="orbit-planet" style="left:318px; top:calc(50% - 50px); width:22px; height:22px; background: radial-gradient(circle at 30% 28%, #FFE4B8, #C2410C 70%, #3A1404);"></div>
+      <div class="orbit-tag" style="left:318px; top:calc(50% + 24px);"><b>VENUS</b>金星 · 联盟</div>
+
+      <!-- Earth · 地球 -->
+      <div class="orbit-planet" style="left:398px; top:calc(50% + 80px); width:26px; height:26px; background: radial-gradient(circle at 30% 28%, #6FA8DC, #2F5F8F 70%, #03101F);"></div>
+      <div class="orbit-tag" style="left:398px; top:calc(50% + 100px);"><b>EARTH</b>地球 · 王明玥</div>
+
+      <!-- Moon (next to earth) -->
+      <div class="orbit-planet" style="left:430px; top:calc(50% + 80px); width:10px; height:10px; background: radial-gradient(circle at 30% 30%, #FFB37A, #F97316 50%, #2A0E04);"></div>
+
+      <!-- Mars · 火星 -->
+      <div class="orbit-planet" style="left:478px; top:calc(50% - 90px); width:20px; height:20px; background: radial-gradient(circle at 30% 28%, #E07F4F, #B5421A 60%, #1A0604);"></div>
+      <div class="orbit-tag" style="left:478px; top:calc(50% - 116px);"><b>MARS</b>火星 · Frontier</div>
+
+      <!-- Jupiter · 木星 -->
+      <div class="orbit-planet" style="left:560px; top:calc(50% + 140px); width:48px; height:48px;
+        background:
+          linear-gradient(180deg, transparent 25%, rgba(78,38,12,0.4) 30%, transparent 38%, rgba(78,38,12,0.45) 50%, transparent 62%, rgba(78,38,12,0.35) 75%, transparent 82%),
+          radial-gradient(circle at 30% 30%, #F8E0B8, #A06840 60%, #4A2A14);"></div>
+      <div class="orbit-tag" style="left:560px; top:calc(50% + 192px);"><b>JUPITER</b>木星 · 官网</div>
+
+      <!-- Saturn · 土星 with rings -->
+      <div class="orbit-planet" style="left:680px; top:calc(50% - 160px); width:40px; height:40px;
+        background: radial-gradient(circle at 30% 28%, #F0DAB5, #8B6840 60%, #2E1F12);">
+        <div style="position:absolute; left:50%; top:50%; width:130%; height:24%; transform:translate(-50%,-50%) rotate(-18deg); border-radius:50%; background: radial-gradient(ellipse 50% 50% at 50% 50%, transparent 38%, rgba(220,195,150,0.85) 54%, transparent 70%);"></div>
+      </div>
+      <div class="orbit-tag" style="left:680px; top:calc(50% - 192px);"><b>SATURN</b>土星 · 投资</div>
+
+      <!-- Uranus / outer placeholder · 天王星 (生态远景) -->
+      <div class="orbit-planet" style="left:820px; top:calc(50% + 50px); width:18px; height:18px; background: radial-gradient(circle at 30% 28%, #B8DCE0, #4A8088 60%, #0E2024);"></div>
+      <div class="orbit-tag" style="left:820px; top:calc(50% + 70px);"><b>URANUS</b>天王 · 生态</div>
+    </div>
+
+    <!-- ── Planet detail grid (8 cells: Sun + 7 planets) ── -->
+    <div class="planets-grid reveal in">
+      <!-- Sun -->
+      <div class="planet-cell">
+        <div class="num">[ 00 / SUN ]</div>
+        <div class="planet-stage">
+          <div class="body" style="background: radial-gradient(circle at 35% 35%, #FFE4A8 0%, #FFB347 22%, #F97316 45%, #C2410C 75%, #4A1604 100%); box-shadow: inset -22px -22px 56px rgba(0,0,0,0.4), 0 0 60px rgba(249,115,22,0.35);"></div>
+        </div>
+        <div class="name">
+          <div class="en">SUN</div>
+          <div class="cn">恒星 · 探月愿景</div>
+        </div>
+        <div class="meta">
+          <div class="k">Diameter</div><div class="v">1,392,700 km</div>
+          <div class="k">Role</div><div class="v o">CORE</div>
+          <div class="k">Hex</div><div class="v">#F97316</div>
+        </div>
+      </div>
+
+      <!-- Mercury -->
+      <div class="planet-cell">
+        <div class="num">[ 01 / MERCURY ]</div>
+        <div class="planet-stage">
+          <div class="body planet-mercury"></div>
+        </div>
+        <div class="name">
+          <div class="en">MERCURY</div>
+          <div class="cn">水星 · 高速 / 信息流</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">0.39 AU</div>
+          <div class="k">Mapped to</div><div class="v o">找人地图</div>
+          <div class="k">Surface</div><div class="v">CRATERED</div>
+        </div>
+      </div>
+
+      <!-- Venus -->
+      <div class="planet-cell">
+        <div class="num">[ 02 / VENUS ]</div>
+        <div class="planet-stage">
+          <div class="body planet-venus"></div>
+        </div>
+        <div class="name">
+          <div class="en">VENUS</div>
+          <div class="cn">金星 · 高密度气场</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">0.72 AU</div>
+          <div class="k">Mapped to</div><div class="v o">具身联盟</div>
+          <div class="k">Surface</div><div class="v">CLOUDED</div>
+        </div>
+      </div>
+
+      <!-- Earth -->
+      <div class="planet-cell">
+        <div class="num">[ 03 / EARTH ]</div>
+        <div class="planet-stage">
+          <div class="body planet-earth"></div>
+        </div>
+        <div class="name">
+          <div class="en">EARTH</div>
+          <div class="cn">地球 · 个人 / 起点</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">1.00 AU</div>
+          <div class="k">Mapped to</div><div class="v o">王明玥</div>
+          <div class="k">Surface</div><div class="v">LIVING</div>
+        </div>
+      </div>
+
+      <!-- Moon · primary brand -->
+      <div class="planet-cell" style="border-top: 1px solid var(--orange);">
+        <div class="num" style="color:var(--orange)">[ 04 / MOON · PRIMARY ]</div>
+        <div class="planet-stage">
+          <div class="body planet-moon"></div>
+        </div>
+        <div class="name">
+          <div class="en" style="color:var(--orange)">MOONBOT</div>
+          <div class="cn">月球 · 品牌母题</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">0.0026 AU</div>
+          <div class="k">Mapped to</div><div class="v o">MOONBOT SPACE</div>
+          <div class="k">Surface</div><div class="v">ORIGIN</div>
+        </div>
+      </div>
+
+      <!-- Mars -->
+      <div class="planet-cell">
+        <div class="num">[ 05 / MARS ]</div>
+        <div class="planet-stage">
+          <div class="body planet-mars"></div>
+        </div>
+        <div class="name">
+          <div class="en">MARS</div>
+          <div class="cn">火星 · 前沿 / 远征</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">1.52 AU</div>
+          <div class="k">Mapped to</div><div class="v o">Frontier 黑客松</div>
+          <div class="k">Surface</div><div class="v">RUST</div>
+        </div>
+      </div>
+
+      <!-- Jupiter -->
+      <div class="planet-cell">
+        <div class="num">[ 06 / JUPITER ]</div>
+        <div class="planet-stage">
+          <div class="body planet-jupiter"></div>
+        </div>
+        <div class="name">
+          <div class="en">JUPITER</div>
+          <div class="cn">木星 · 体量 / 主舞台</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">5.20 AU</div>
+          <div class="k">Mapped to</div><div class="v o">探月官网</div>
+          <div class="k">Surface</div><div class="v">BANDED</div>
+        </div>
+      </div>
+
+      <!-- Saturn -->
+      <div class="planet-cell">
+        <div class="num">[ 07 / SATURN ]</div>
+        <div class="planet-stage saturn-stage">
+          <div class="saturn-ring back"></div>
+          <div class="body planet-saturn"></div>
+          <div class="saturn-ring front"></div>
+        </div>
+        <div class="name">
+          <div class="en">SATURN</div>
+          <div class="cn">土星 · 资本 / 环系</div>
+        </div>
+        <div class="meta">
+          <div class="k">Distance</div><div class="v">9.58 AU</div>
+          <div class="k">Mapped to</div><div class="v o">投资机构</div>
+          <div class="k">Surface</div><div class="v">RINGED</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Mission map · 产品对应行星 ── -->
+    <div class="mission-map reveal in">
+      <div class="mission-row">
+        <div class="idx">[ 04 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 30%, #FFB37A, #F97316 50%, #2A0E04); box-shadow: 0 0 24px rgba(249,115,22,0.3), inset -8px -8px 18px rgba(0,0,0,0.5);"></div>
+        <div class="product"><div class="pn">MOONBOT SPACE</div><div class="pc">月球 · 母品牌 / 社区主体</div></div>
+        <div class="desc">10,000+ 精英会员的总入口。所有其他产品的引力中心。</div>
+        <div class="stat">PRIMARY</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 06 ]</div>
+        <div class="mini" style="background: linear-gradient(180deg, transparent 25%, rgba(78,38,12,0.4) 30%, transparent 38%, rgba(78,38,12,0.45) 50%, transparent 62%, rgba(78,38,12,0.35) 75%, transparent 82%), radial-gradient(circle at 30% 30%, #F8E0B8, #A06840 60%, #4A2A14);"></div>
+        <div class="product"><div class="pn">探月官网</div><div class="pc">木星 · 主舞台</div></div>
+        <div class="desc">体量最大的展示载体。承载所有产品矩阵的统一叙事。</div>
+        <div class="stat">JUPITER</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 03 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 28%, #6FA8DC, #2F5F8F 70%, #03101F);"></div>
+        <div class="product"><div class="pn">王明玥个人站</div><div class="pc">地球 · 起点</div></div>
+        <div class="desc">设计语言已验证的样板。所有视觉规范的实战参考。</div>
+        <div class="stat">EARTH</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 01 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 30%, #B8B0A6, #4F4942 70%, #1F1A15);"></div>
+        <div class="product"><div class="pn">找人地图</div><div class="pc">水星 · 高速信息</div></div>
+        <div class="desc">人才坐标的高密度可视化。轨道最近，节奏最快。</div>
+        <div class="stat">MERCURY</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 05 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 28%, #E07F4F, #B5421A 60%, #1A0604);"></div>
+        <div class="product"><div class="pn">Frontier 黑客松</div><div class="pc">火星 · 前沿远征</div></div>
+        <div class="desc">三天极限协作。让最硬核的研究在最短时间内变成产品。</div>
+        <div class="stat">MARS</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 02 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 28%, #FFE4B8, #C2410C 70%, #3A1404);"></div>
+        <div class="product"><div class="pn">具身智能产业联盟</div><div class="pc">金星 · 高密度气场</div></div>
+        <div class="desc">200+ 机器人公司 · 100+ 投资机构在此持续放电。</div>
+        <div class="stat">VENUS</div>
+      </div>
+      <div class="mission-row">
+        <div class="idx">[ 07 ]</div>
+        <div class="mini" style="background: radial-gradient(circle at 30% 28%, #F0DAB5, #8B6840 60%, #2E1F12); position: relative;">
+          <div style="position:absolute; left:50%; top:50%; width:130%; height:22%; transform:translate(-50%,-50%) rotate(-18deg); border-radius:50%; background: radial-gradient(ellipse 50% 50% at 50% 50%, transparent 38%, rgba(220,195,150,0.85) 54%, transparent 70%);"></div>
+        </div>
+        <div class="product"><div class="pn">资本环系</div><div class="pc">土星 · 多层资本环</div></div>
+        <div class="desc">从天使到 Pre-IPO，¥3B+ 资本池构成探月的环。</div>
+        <div class="stat">SATURN</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ SLOGAN ANCHOR ══════════╗ -->
+<section class="slogan" id="slogan">
+  <div class="wrap">
+    <div class="slogan-mark reveal in">THE BRAND ANCHOR · 品牌收束点</div>
+    <div class="slogan-text reveal in">
+      <span class="dim">We're born too late to explore the earth,</span>
+      <span class="dim">too early to travel to other galaxies,</span>
+      <span class="end">Just in time to solve robotics.</span>
+    </div>
+    <div class="slogan-sig reveal in">— MOONBOT&nbsp;SPACE&nbsp;·&nbsp;探月具身智能社区 —</div>
+  </div>
+</section>
+
+<!-- ╔══════════ DO / DON'T ══════════╗ -->
+<section class="s" id="voice">
+  <div class="wrap">
+    <div class="s-head reveal in">
+      <div class="s-num">07 / VOICE &amp; TONE</div>
+      <div class="s-title">
+        <div class="s-title-en">IS / IS NOT</div>
+        <div class="s-title-cn">是 / 不是 — 调性边界即品牌资产</div>
+        <div class="s-desc">克制是这个品牌的高级感来源。如果一个元素去掉之后页面没有变弱，那就去掉它。一千个"不"换一个"是"。</div>
+      </div>
+    </div>
+
+    <div class="do-grid reveal in">
+      <div class="do-col do">
+        <h3>IS <span class="ch">是</span></h3>
+        <ul>
+          <li><span class="mark">+</span><span class="text">前沿、克制、硬核、高端</span></li>
+          <li><span class="mark">+</span><span class="text">学术感、产业感、仪式感</span></li>
+          <li><span class="mark">+</span><span class="text">宇宙叙事、长期主义</span></li>
+          <li><span class="mark">+</span><span class="text">"中国具身智能的年度集会"</span></li>
+          <li><span class="mark">+</span><span class="text">"Just in time."</span></li>
+          <li><span class="mark">+</span><span class="text">"MAKE ROBOTICS REAL"</span></li>
+          <li><span class="mark">+</span><span class="text">数字 / 数据 / 事实陈述</span></li>
+        </ul>
+      </div>
+      <div class="do-col dont">
+        <h3>IS NOT <span class="ch">不是</span></h3>
+        <ul>
+          <li><span class="mark">×</span><span class="text">娱乐化、大众化、潮牌</span></li>
+          <li><span class="mark">×</span><span class="text">二次元、可爱、温暖、活泼</span></li>
+          <li><span class="mark">×</span><span class="text">圆角、渐变、彩色背景</span></li>
+          <li><span class="mark">×</span><span class="text">"最大、最热、最潮"</span></li>
+          <li><span class="mark">×</span><span class="text">表情符号 / 网络流行语</span></li>
+          <li><span class="mark">×</span><span class="text">粒子动画 / 3D 翻转 / 弹跳</span></li>
+          <li><span class="mark">×</span><span class="text">Stripe / Notion / Apple 式语汇</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════ FOOTER ══════════╗ -->
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="./MOONBOT SPACE — Design System_files/moonbot-logo.svg" alt="MOONBOT SPACE" style="width:280px;max-width:100%;height:auto;display:block">
+      <div style="margin-top:24px;font-family:var(--f-mono);font-size:11px;color:var(--warm-faint);letter-spacing:0.12em">DESIGN&nbsp;SYSTEM&nbsp;v1.0&nbsp;·&nbsp;2026.04.25</div>
+    </div>
+    <div class="col">
+      <h4>System</h4>
+      <ul>
+        <li>Color</li>
+        <li>Typography</li>
+        <li>Shape</li>
+        <li>Motion</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>Products</h4>
+      <ul>
+        <li>探月官网</li>
+        <li>找人地图</li>
+        <li>具身联盟</li>
+        <li>Frontier 黑客松</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>References</h4>
+      <ul>
+        <li>Linear</li>
+        <li>Vercel</li>
+        <li>王明玥个人站</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap baseline">
+    <div>© 2026 MOONBOT SPACE · 探月具身智能社区</div>
+    <div>BORN AT TSINGHUA · BUILT FOR THE PLANET</div>
+  </div>
+</footer>
+
+<!-- ╔══════════ JS ══════════╗ -->
+<script>
+  // ── CUSTOM CURSOR · lerp 0.12 ──
+  (function () {
+    const dot  = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+    let rx = mx, ry = my;
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
+    });
+    function tick () {
+      rx += (mx - rx) * 0.12;
+      ry += (my - ry) * 0.12;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+      requestAnimationFrame(tick);
+    }
+    tick();
+    // hover state
+    document.querySelectorAll('a, button, .card, .motion-item, .tag, input, .swatch')
+      .forEach(el => {
+        el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+        el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+      });
+  })();
+
+  // ── SCROLL REVEAL ──
+  (function () {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  })();
+</script>
+
+
+</body></html>
